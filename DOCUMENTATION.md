@@ -1,0 +1,1 @@
+# Day 20 Documentation – Food Delivery Streamlit Dashboard\n\nSee the accompanying DOCX for the complete project report. Run `pip install -r requirements.txt`, `python -m src.generate_data --rows 40000`, `pytest -q`, and `streamlit run app.py`.\n

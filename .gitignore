@@ -1,0 +1,1 @@
+__pycache__/\n*.py[cod]\n.venv/\n.pytest_cache/\n.streamlit/secrets.toml\n.env\ndata/*.csv\n!data/.gitkeep\nreports/*\n!reports/.gitkeep\n
